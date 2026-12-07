@@ -1,22 +1,4 @@
 {
-  "6215": {
-    "id": "6215",
-    "name": "♥무주군 최대 15만원의 혜택 네이버페이 2만 원 증정♥",
-    "host": "무주군 자치행정과",
-    "start": "20261130",
-    "end": "20261213",
-    "hash": "b6b88de86e79927c",
-    "quota": null,
-    "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
-    "locgov": "52730",
-    "region": "전북특별자치도 무주군",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6215/202612070920180002.png"
-    ]
-  },
   "6076": {
     "id": "6076",
     "name": "울산 북구 고향사랑기부 연말정산 맞이 이벤트",
@@ -26,14 +8,9 @@
     "hash": "80fd3dd9f82346a9",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "31200",
-    "region": "울산광역시 북구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6076/202611301053150775.jpg"
-    ]
+    "note": "150명 무작위 추첨(포스터)",
+    "category": "draw",
+    "reason": "reviewed"
   },
   "6066": {
     "id": "6066",
@@ -57,14 +34,14 @@
         "code": "G2000012893"
       },
       {
-        "name": "[선물용]건표고세트",
+        "name": "양양김양희 들기름, 들깨가루 답례품 세트",
         "points": 30000,
-        "code": "G2000013840"
+        "code": "G2000014868"
       },
       {
-        "name": "양양 해풍추이건표고세트",
+        "name": "실속간편요리세트",
         "points": 30000,
-        "code": "G2000013712"
+        "code": "G2000017265"
       }
     ]
   },
@@ -231,21 +208,6 @@
     "category": "none",
     "reason": ""
   },
-  "6098": {
-    "id": "6098",
-    "name": "♡ 연말정산 대비 충청북도 고향사랑기부제 답례품(한돈,햅쌀) 증량 이벤트 ♡",
-    "host": "충청북도 도민소통과",
-    "start": "20261123",
-    "end": "20261215",
-    "hash": "7fb5b9c2b8e16359",
-    "quota": null,
-    "flags": [
-      "예산 소진 시 조기 종료"
-    ],
-    "note": "",
-    "category": "none",
-    "reason": ""
-  },
   "6133": {
     "id": "6133",
     "name": "왔어요 왔어! 10만원 기부 시 16만원 잡을 기회! 완도군 제2차 연말 이벤트 두둥!!",
@@ -298,15 +260,9 @@
     "hash": "379fead8a81781f7",
     "quota": 1000,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_amount",
-    "locgov": "43130",
-    "region": "충청북도 충주시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/editor/20261124/b8278e59-b3c5-4fb4-b4e8-3e4922f9bdba0/editor.png",
-      "https://ilovegohyang.go.kr/upload/featured/4805/202611241407190865.png"
-    ]
+    "note": "네이버페이 1만 원",
+    "category": "other",
+    "reason": "reviewed"
   },
   "6101": {
     "id": "6101",
@@ -333,14 +289,9 @@
     "hash": "a9cec1565255ab47",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "47210",
-    "region": "경상북도 영주시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6135/202611291842270707.png"
-    ]
+    "note": "매일 선착순 250명 1만 원",
+    "category": "other",
+    "reason": "reviewed"
   },
   "6026": {
     "id": "6026",
@@ -414,19 +365,6 @@
     "category": "other_amount",
     "reason": ""
   },
-  "6128": {
-    "id": "6128",
-    "name": "★연말정산 완벽 대비 미추홀구 감사이벤트",
-    "host": "인천광역시 미추홀",
-    "start": "20261116",
-    "end": "20261215",
-    "hash": "eec9b37ef1669449",
-    "quota": null,
-    "flags": [],
-    "note": "",
-    "category": "other_amount",
-    "reason": ""
-  },
   "5932": {
     "id": "5932",
     "name": "🎁〔경남 함안군〕 함안에 기부하고, 연말 행운 잡고!",
@@ -436,14 +374,9 @@
     "hash": "e0bc3bd5cbc7c321",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "content_changed",
-    "locgov": "48730",
-    "region": "경상남도 함안군",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/5932/202612040915110793.png"
-    ]
+    "note": "네이버페이 1만 원 400명 추첨(공지 변경)",
+    "category": "other",
+    "reason": "reviewed"
   },
   "5991": {
     "id": "5991",
@@ -582,12 +515,9 @@
     "hash": "180c6928a8e7859f",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
-    "locgov": "43720",
-    "region": "충청북도 보은군",
-    "posters": []
+    "note": "100명 무작위 추첨",
+    "category": "draw",
+    "reason": "reviewed"
   },
   "6125": {
     "id": "6125",
@@ -658,22 +588,6 @@
     "category": "none",
     "reason": ""
   },
-  "6136": {
-    "id": "6136",
-    "name": "[담양군] 담양 산타축제 성공기원 이벤트",
-    "host": "전남광주통합특별시 담양군",
-    "start": "20261130",
-    "end": "20261215",
-    "hash": "ec2cea3a2f01b19e",
-    "quota": 500,
-    "flags": [
-      "위기브 가능",
-      "예산 소진 시 조기 종료"
-    ],
-    "note": "",
-    "category": "other_amount",
-    "reason": ""
-  },
   "5396": {
     "id": "5396",
     "name": "[인제군] 🎁고향사랑기부제 연말맞이 이벤트🎁",
@@ -713,14 +627,14 @@
         "code": "G2000009051"
       },
       {
-        "name": "(전남 진도군) 진도황금울금분말 300g",
-        "points": 30000,
-        "code": "G2000010721"
-      },
-      {
         "name": "고향선물 기삼전복 16-18마리 1kg 손질칼 선물포장 수산물 신선특허 내일도착",
         "points": 30000,
         "code": "G2000012273"
+      },
+      {
+        "name": "(전남 진도군)잡곡선물세트[기장,쌀귀리,수수]",
+        "points": 30000,
+        "code": "G2000013637"
       }
     ]
   },
@@ -792,14 +706,9 @@
     "flags": [
       "1인 1회"
     ],
-    "note": "",
-    "category": "review",
-    "reason": "no_amount",
-    "locgov": "47290",
-    "region": "경상북도 경산시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6085/202611232037190867.gif"
-    ]
+    "note": "5만·3만·1만 원 추첨, 2만 원 없음",
+    "category": "other",
+    "reason": "reviewed"
   },
   "5719": {
     "id": "5719",
@@ -827,21 +736,6 @@
     "flags": [],
     "note": "",
     "category": "none",
-    "reason": ""
-  },
-  "6032": {
-    "id": "6032",
-    "name": "[네이버페이] 지정기부로 마음 전하고, 네이버페이도 받자!",
-    "host": "강릉시 특별자치과",
-    "start": "20261111",
-    "end": "20261231",
-    "hash": "892516b30ccc5888",
-    "quota": null,
-    "flags": [
-      "지정(특정)사업 기부"
-    ],
-    "note": "",
-    "category": "other_amount",
     "reason": ""
   },
   "6063": {
@@ -894,13 +788,28 @@
     "hash": "e6d7d6019e606883",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "10만 원 이상 기부자 자동 참여",
+    "category": "all",
+    "reason": "reviewed",
     "locgov": "12240",
     "region": "전남광주통합특별시 서구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6092/202612021051030510.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "[기간한정~12/15] 한우1등급 꽃등심 600g(300g+300g)",
+        "points": 30000,
+        "code": "G2002044148"
+      },
+      {
+        "name": "[~12/15 한정] 운림가 전통 국산 통영 생 굴 김치 2.6kg + 알타리 총각2kg",
+        "points": 30000,
+        "code": "G2002044782"
+      },
+      {
+        "name": "[기간한정 ~12/15] 100% 국내산 생 오겹살 1.9kg(1.2kg + 700g)",
+        "points": 30000,
+        "code": "G2002043262"
+      }
     ]
   },
   "6093": {
@@ -1065,6 +974,11 @@
     "mall_ok": true,
     "gifts": [
       {
+        "name": "[울산중구] 아늑한 면 와플 발매트 세트(프릴1장+심플1장)",
+        "points": 30000,
+        "code": "G2000012907"
+      },
+      {
         "name": "친환경 주방용품",
         "points": 30000,
         "code": "G2000011203"
@@ -1073,11 +987,6 @@
         "name": "울산큰애기손맛담은 프리미엄어간장 450ml*2 SET",
         "points": 30000,
         "code": "G2000011588"
-      },
-      {
-        "name": "[울산중구] 울산동백/대나무/학 100수 고밀도 누빔 베개패드세트(2장)",
-        "points": 30000,
-        "code": "G2000012855"
       }
     ]
   },
@@ -1096,11 +1005,11 @@
   },
   "6139": {
     "id": "6139",
-    "name": "❤️네이버페이 2만원 지급+기아유니폼 경품+답례품증량🤶",
+    "name": "❤️네이버페이 2만원 증정+기아유니폼 경품(27.1.4추첨)🤶",
     "host": "전남광주통합특별시 북구",
     "start": "20261201",
     "end": "20261215",
-    "hash": "054d511fcf9ea530",
+    "hash": "d993a00a7ca51be3",
     "quota": null,
     "flags": [],
     "note": "",
@@ -1159,13 +1068,28 @@
     "hash": "d736c26e40f48173",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "기부 후 네이버폼 신청, 네이버페이 등 상품권 2만 원 택1, 예산 소진 시 조기 종료",
+    "category": "conditional",
+    "reason": "reviewed",
     "locgov": "51210",
     "region": "강원특별자치도 속초시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/5985/202611240928470794.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "[강원도 속초] 만석닭강정 보통맛 순살 2박스",
+        "points": 30000,
+        "code": "G2000007094"
+      },
+      {
+        "name": "속초 오징어순대 세트(통오징어순대 2마리+슬라이스 1마리+명태회무침 220g)",
+        "points": 30000,
+        "code": "G2002010412"
+      },
+      {
+        "name": "속초 반건조생선 선물세트(민어1마리,임연수1마리,두절열기3마리,부세조기2마리)",
+        "points": 30000,
+        "code": "G2002004643"
+      }
     ]
   },
   "6116": {
@@ -1296,6 +1220,47 @@
     "category": "none",
     "reason": ""
   },
+  "6224": {
+    "id": "6224",
+    "name": "★연말정산 완벽 대비 미추홀구 감사이벤트",
+    "host": "인천광역시 미추홀",
+    "start": "20261116",
+    "end": "20261215",
+    "hash": "eec9b37ef1669449",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "other_amount",
+    "reason": ""
+  },
+  "6225": {
+    "id": "6225",
+    "name": "[경기도 광명시] 고향사랑기부제 네이버페이 10,000포인트 증정 이벤트",
+    "host": "광명시",
+    "start": "20261204",
+    "end": "20261215",
+    "hash": "bb626d2d981a455c",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "other_amount",
+    "reason": ""
+  },
+  "6232": {
+    "id": "6232",
+    "name": "연말맞이 창원사랑상품권 추가 증정 이벤트",
+    "host": "창원시 세정과 고향사랑기부팀",
+    "start": "20261207",
+    "end": "20261220",
+    "hash": "7f4adf461577a4a1",
+    "quota": null,
+    "flags": [
+      "지정(특정)사업 기부"
+    ],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
   "6201": {
     "id": "6201",
     "name": "★ 네이버 페이 증정 ★ 13월의 월급, 여주시 고향사랑기부로 더하기!",
@@ -1359,14 +1324,14 @@
     "mall_ok": true,
     "gifts": [
       {
-        "name": "동두천사랑카드(지역화폐 3만원/5만원/10만원권)",
-        "points": 30000,
-        "code": "G2000014303"
-      },
-      {
         "name": "삼겹살 1kg",
         "points": 30000,
         "code": "G2000018629"
+      },
+      {
+        "name": "동두천사랑카드(지역화폐 3만원/5만원/10만원권)",
+        "points": 30000,
+        "code": "G2000014303"
       },
       {
         "name": "티에라 멀티 프라이팬 캠핑 백패킹 후라이팬 접이식 찜기세트 전용파우치포함 국산",
@@ -1380,7 +1345,7 @@
     "name": "[매일 선착순300명] 울진사랑카드 2만원 추가 지급",
     "host": "경상북도 울진군",
     "start": "20261201",
-    "end": "20261207",
+    "end": "20261212",
     "hash": "41864d03f458b80a",
     "quota": 300,
     "flags": [
@@ -1412,16 +1377,30 @@
     "start": "20261201",
     "end": "20261220",
     "hash": "1db26e83e5b2c9fc",
-    "quota": null,
+    "quota": 100,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "10만 원 이상 기부 100명 선착순",
+    "category": "firstcome",
+    "reason": "reviewed",
     "locgov": "27200",
     "region": "대구광역시 남구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/editor/20261130/6d5c343d-0bd1-4b83-9f95-67c13a2b3e8a0/editor.png",
-      "https://ilovegohyang.go.kr/upload/featured/6146/202611301601500180.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "[대구 남구]블루웨일드립백",
+        "points": 30000,
+        "code": "G2000008994"
+      },
+      {
+        "name": "(대구 남구)(무설탕, 무당) 화통 아삭깍두기 4kg",
+        "points": 30000,
+        "code": "G2002040080"
+      },
+      {
+        "name": "[대구 남구]명덕빵앗간 쿠키10종세트",
+        "points": 30000,
+        "code": "G2002040349"
+      }
     ]
   },
   "6162": {
@@ -1452,11 +1431,11 @@
   },
   "6188": {
     "id": "6188",
-    "name": "[네이버페이 2만원 드림] 대구시청 고향사랑기부제 연말 이벤트",
+    "name": "[네이버페이 2만원 드림/12.7.오후 6시기준 잔여 170건] 대구시청 고향사랑기부제 연말 이벤트",
     "host": "대구광역시",
     "start": "20261207",
     "end": "20261220",
-    "hash": "a3b3cf9a95d20cad",
+    "hash": "53caa87b4d408c86",
     "quota": 250,
     "flags": [
       "1인 1회"
@@ -1494,15 +1473,9 @@
     "hash": "d8eaf73af6497c47",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "48890",
-    "region": "경상남도 합천군",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/editor/20261201/9f0a6aeb-a575-4662-84f8-8fd15d33ecbd0/editor.jpg",
-      "https://ilovegohyang.go.kr/upload/featured/6175/202612012050340970.jpg"
-    ]
+    "note": "200명 추첨(포스터)",
+    "category": "draw",
+    "reason": "reviewed"
   },
   "6212": {
     "id": "6212",
@@ -1523,19 +1496,33 @@
     "host": "영암군청 홍보전략실 고향사랑팀",
     "start": "20261201",
     "end": "20261215",
-    "hash": "c4cfe0fa8ed44d77",
+    "hash": "c36009f0359f0dd3",
     "quota": null,
     "flags": [
       "1인 1회"
     ],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "10만 원 이상 기부자 자동응모",
+    "category": "all",
+    "reason": "reviewed",
     "locgov": "12800",
     "region": "전남광주통합특별시 영암군",
-    "posters": [
-      "https://ilovegohyang.go.krdata:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALcAAAC3CAYAAABQbs+fAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAComSURBVHhe7Z17dFTl9fe/c59kMiETkkCAZMAQRApIuEhBSqjSVREFwVS02KV0WRQk3NqQ0AtBWy7VKgZTUVeR4qVLuWhssSoqNRWwEihFRIEEQkgAk5CQ68xk5sw87x+/TN6es88zyQlDTMfns9b+5zub55yZ2RPm2bP3fnSMMQaBIMLwBSTolaJAECnogn+5GWPw+/2QJEnp0+swGAwwGo3Q6XQyPXj/yv+M9Ho9TCYT8f+mCAQCkCQJgUBA+VDYsFgsV/18GWOQJAl+v1/5UK/DaDTCYDB0PGdfQPr/wS1JEt5//30UFxcr/12vY8KECZgxYwZiYmJk+okTJ7Bz5064XC6ZPmjQICxevBhGo1Gmf1NcuHABRUVFqKioUD4UNvLy8hAfH6+UNdHS0oJ3330XJSUlyod6HZmZmfjhD3/Y8R77AhLA2nG73SwnJ4cB6PW2YMECVl1dHbz1DoqKipjD4SD+48ePZx6PR+n+jXHkyBE2adIkcp/htPLycuVlNVNdXc0WLFhA1u6NlpOTw9xud8e9e/0+Jr5zCyIWEdyCiEUEtyBi6VJwG41GREVF9biZTCblrXSLQCAAt9sNl8slM7fbrXTtEXQ6HaxWK3m+VqsVen2X3pIO1NaJiopSzZQwxuDxeMjr4HK5NGfJTCYTuWZPmJakQEe2xOPxYM2aNXjyySdlDkajEePHj0dmZqZM7wmOHDmC/fv3w+PxyPQFCxZg48aNSEpKkulvv/02FixYgCtXrsj0gQMH4pFHHiEvTJ8+fbBo0SKZ1hNcuHABf/3rX0m2pKGhAXv27MGFCxdkeigWLlwIh8OhlJGbm0t0SZLw6quv4uuvv5bpVqsVM2fORHp6ukyvqalBXl4etm3bJtOtViumTJmCcePGyfSeoLi4GIcPHyYfxpycHDz++OOwWq1AV7MlUVFRLDc3t2MX2pMUFBSw+Ph4ck9asyU8czqdyiW+UUpLS9nkyZPJfYayU6dOKZfh4vF42Pjx48kaDoeDFRUVKd252ZL4+HhWUFCgdO8RcnNzWVRUFLknkS0RfKsQwS2IWERwCyKWbgd3sBbF5/Ndtfn9flIPEk50Oh2MRiMxXjaGMUbu0efzqdatdIdgzYba+rx6k2A9jdJ47wHvPpX/Pvg6aM3SqNHbYqLTbElUVBSWLl2KjRs3ynS/34/jx4/jn//8p0zvDhkZGZg0aRLJZmzevBmPPfYY6uvrZbrWbElSUhKysrJgMBhkenx8PNauXSvTAODKlSt45ZVXlDKSkpIwd+5cmM1m5UOaqKmpQXFxMS5duiTTa2tr8eqrr+LcuXMy3WQyYe7cueT5AoDT6VT9kD744IOIjY2VaZIk4ZlnnsH58+dlenR0NObPn49Ro0bJdF62JD4+Hvn5+Vi6dKlMlyQJn376KY4ePSrTu8PUqVMxatQo8p7l5eVh8+bNJI0b1myJ1+tlBQUFxL87tmLFCtlON0i4siVaa0tOnTpF1gDAxo0bxxobG5XumtFaW2K321lJSYlyGcYYY+np6cQf17i2hJctcbvdbMWKFcS/O1ZQUMC8Xq/yEiJbIhDgar5zCwS9HRHcgohFBLcgYjGsbU8XSJKEf/zjHzh48KDMwWQyYeLEiZg+fbpMDwQCOHz4MN577z2Z3h0mTZqEW2+9lWRLPvvsMxQXF5OdcUZGBqZPnw6bzSbTvV4vDAYDxowZgwkTJnRYWloazp49i5KSEpmdOnUKN954o2wNtGeCXC6XbI0JEyZg8uTJuPnmm8l9asXn8yEQCCA9PV22/rBhw1BbW4uWlhaZv06ng91ux+nTp8lzeP/990nnEQAsX74ccXFxMk2SJOzevRsff/yxbI3jx4/D4XCQWpTW1lZ8+OGH+M9//iPTo6KiMG3aNEycOFGmS5KEjz76CP/6179keneYMWMGJkyYQLIlH374IT777DNSW3LzzTfj+9//fsd7E2CByMqW8Dh06BAzm81knUioLeGZWrbkWteWiGyJQNBDiOAWRCwiuAURiwhuQcRyddv+XsaZM2ewd+9etLW1yfS2tjYsXryYFOIYjUY888wzMg0A4uLi8OCDDyplzVy8eBEff/wxampqlA+pcvnyZVy8eFEph+SBBx4gWREA2LVrF8nqSJKE6upqmRbRBHeXkZAt0VpbUl5eTnwBsPT0dKVrtzhw4ADLyMgg64fTeJ04TqeT+PJMZEsEgv8xRHALIhYR3IKIRQS3IGLpdrZEr9cjIyMDK1asUD6kmczMTFJD0B3S0tKwePFiUmuRkpKiun5sbKzq/ZtMJjz99NNKmUtycjJmzJhBshYDBgzA/fffj2nTpsn0mpoa7Nu3j3Ti8DCZTPjRj36Efv36KR8i9SBBHnroIdLB5Pf78cYbb1yzjInBYAjbfJuMjIyrb30L7i61ZksCgQDz+XzM7XZftXm9XhYIBJSX0JwtkSSJrO12u5nH41FdPxAIEF+3282++OILZrFYumyZmZmsrKxMuTzz+/3M4/GQ9Q8ePMgmTpxInhfPYmJi2IEDB8g6breb+f1+5WUZa68jUfo2NDSwsWPHkvXDlS0JBALM6/WS63bHfD6f6nvWI9mSYNOt1Wq9agvXYHiDwUDWtlqt3EHswbFmSjOZTGhra+uy+TgNuXq9HhaLhaxvsVg0/VXS6XQwm81kHWuI8Wtq1w3lHw50Oh1MJhO5ZnfMqHK4gFau3TMVCL5hRHALIhYR3IKIpdO5JSaTCZmZmbjzzjtlek9QXFyM9957j2Q/eHNLzp49iw8++IDUlgTnlihrLZqamvDnP/9ZpqG9o0c52wPtWY4333wTPp9Ppk+ePBnbt2/H0KFDZfqlS5fw8ccfo7a2Vqa3tbWhtraWTK9tbGzE3r17yRRWu92Offv2Yfz48TIdAF5++WU0NDQoZdW5JW1tbZgyZQoOHz4s0x0OB7Zt24bZs2fLdN7ckujoaNx2221hy4xo4W9/+xuKi4vJe6A2t6TT4Eb7yNro6GilfM3xeDxwu91ks8YL7nfffRdLliwhb3ZGRgbeeecdWCwWmX7+/HlkZGTINLQPuvnggw+UMo4dO4bZs2eTNjBecB86dAi5ubn4/PPPZfqIESOQn59Prl1eXo7FixeTA5ZCBfeECRNw9uxZpYyjR48iNTVVpoUruHU6HaLa54n3NC6Xi/xRACe4O00F9kbjpQKvdeFUSUkJs9vtxH/y5MmstLRU6c4tnMrIyGAHDhxQunPbzMI1lCdcbWa90cKaChQIejsiuAURiwhuQcTSsaH0+XwoKirCu+++q/TpdUyZMgVZWVkkG3D06FG89NJLaG1tlekxMTEYPXo0+XXO4/GQzRXa53Konfdy7tw5PPnkk2RDk5aWhoceeohscJubm3HmzBmyAY2JiUFaWhrsdrtMr6mpwZ/+9CecOXNGplutVuTk5GDw4MEyHQBWr16t2ulTXl5O/CVJwvr168kUWZvNhp/+9Kdkg9vU1IRdu3Zh//79Mr03MmPGDNx1110dE29l2RLGGFpbW0narTditVoRExNDgrWtrQ3Nzc1kxvUXX3yBn/zkJyR9NGDAAOzdu1emAUBFRQVmzpyplCFJEhoaGkj2xmg0IjY2lhRnjRkzBr/61a9www03yPSvvvoK69atI8Nu/H4/mpqayMAZnU6HuLg4ksoEgLq6OvJ8wQluxhgaGhrI66DX62G320k2KRAIoKWlhXyYeyPR0dGw2Wyys987siWRjNahPLwRxlpt0qRJ7MiRI8rlNY8w7o6pZUu+TYhsiSCiEcEtiFhEcAsilo4Npd/vx8mTJ1FWViZzMBgMuO666zBixAiZHory8nLyk/M3SVlZGfLy8shGzel0kswBAJw+fRrXX3+9UkafPn1Up7zW19fj3//+N9mMT5o0CYWFhRg7dqxMP3PmDF588UWcPHlSpvOQJAkHDhxAY2Oj8iHccsstiImJUcq45557VHUtWCwWjBgxgvyMz8Pv9+Orr74i2R4AGDlyJNLS0pQyPv/8c5SXlytlzQwdOhTDhw/v2NTLsiVtbW3YsGEDNm/eLPtHUVFRWLhwIfLz82V6KLZu3YqcnByl/I0hSRKam5uVsubgvvHGG/H222+TFN6hQ4ewaNEishYvuCVJ0nTeenNzM2bPno1jx44pH8KhQ4dUgyYzM1PTMdtqJCQkID8/H/Pnz1c+pIrH48Hvfvc7PPfcc8qHsG7dOtWjyHNycrB161alrJmlS5di9erVHRmfLtWW8NrMQlFYWEjW6Y2mNVvCO/Bp//79LC0tjfjzsiVaaWxsZOPGjSPrI0xDeXiWmJjItm7dqlyaizvEUJ5NmzYp3RljjC1evJj4dsdEbYngW4UIbkHEIoJbELF0bCi9Xi+ef/55cnKu1WrFvHnzsGTJEpkeCARQW1ur2rGyc+dO1aYHHv369cOgQYOuutuZR2trK06ePEl+Nk9OTsbbb78t09Be46F2snBqaiqWL19OivQ///xz5Ofnkw0cb0PJw+PxoLy8nNSieDwe1ZN/AWD37t2q2YxZs2Z1eS6KJEk4d+4cafJITEzExo0b8dOf/lSm8/B4PPjlL3+JTZs2KR/CihUrcN999yllPPHEE9i1a5dSRmpqKhITE0lMVFVVobq6mryXIZsVgnNIPB4PMZ/P1/FFPYjX62WFhYXMbDYTMxgM5At/KFu6dClraGgg1w2XHThwQPXndwDk3s1mM7vhhhvIGh6Ph3366aesb9++xN9oNJJ10Y0NZVlZGZs6dSpZv2/fvuzTTz8l9+PxeLhzS9ra2ogvzy5dusTuuOMOcv/h3FAaDAbyvMxmM9Pr9cQXAHvqqadYc3Mzuddf/OIX2ueWBOeQWCwWYsq8bhC/3w+v10vM7/crXUNiMBjINcNpamejB1Heu9frhSRJZA1L++ug9A36hwPGGCRJIut7vV7ue6MsHgtiNpuJL8/MZjN3nXDBixW1oi+0F6Mp79NisZDitFBc22ckEHyDiOAWRCwiuAURS0dwM8ZQX1+Pc+fOdckqKirg8/ngdDq7bLyJpDyamppw/vx5cu3Lly+rfq93uVyq/hcvXiS76+5gsViQmppKnlf//v25+xI12tracOnSJXKfVVVV17QxIBAI4OLFi6rXjYmJIc8rJSVFU32KTqdDfHw8WcfpdJKShSBa/R0OB/F1tseWMrPS6c/vPDMajSw7O7tjd9oVNm3aRNZBD5yJo9V4ox14aP35XWuzQqjRDlrwaBztEE6WLVtGrguAFRYWKl3Dgvj5XRDRiOAWRCwiuAURiwhuQcTSo8EdFxeH9PR0YiaTCWfOnMHp06dl5vV64XQ6iX+/fv1Uf6kKzgNR+qekpNCddPuvYErf9PR0DBgwgNzL6dOncf78edUsjVYsFgtSUlLIdZ1OJ6lb6Yzy8nJynzwrKyu75tmY2tpact3Tp0/jypUrSveQ1NTUoLS0lKxTX1/P/VWTENxd9kS2hMdTTz3FLBYLuUZ2dja7fPmy0l0z4RrtcK2bFcI5CFOLhStbEqq2hGe8bEl2drZqzc6GDRtYa2ur0p0gsiWCiEYEtyBiEcEtiFhEcAsiFlknzpYtW0gnDg+DwYCsrCxNIxyqq6tRWVmplPHaa6/hueeeg9frlenz5s3DwoULyTTXhIQEDBw4kNRpNzQ04Ny5c6S+uqKiAk888QTJdMTHx2P9+vUyDe079TVr1ihlDB8+HC+88AJsNptMP3DgAB544AEyr4PXidPa2orKykrScVNVVYX8/Hwy8yU6OhovvPAChg8fLtMBYM2aNapTXo8fP05eTx52ux1r167F1KlTZbrJZMLAgQORkJAg0yVJwsWLF8l1JUlCUVERPvzwQ5kOAJWVlcQfAFatWoUf/ehHShlvvPEGiouLSWZkzpw5uOWWW8h7379/fwwYMKCjLp104rjdbtbY2NhlU6sHCcUf//hHZrfbiallSgAwk8nEYmJiiP+iRYtYTU2Ncnm2Z88elpKSQvynTJnCamtryf1/8cUXxNdut7PRo0cT38bGRtbS0qJ6qq3WbMnRo0fZrbfeSq5rs9m4XUzR0dHE3263s//85z/kPhsbG1lqaipZI5RFRUWRtYcMGcJefvll5e2zuro6lpOTQ/wTEhLYk08+Se6lsbGRLVq0iFwTALNYLGQdu93ONm3axOrq6sg6eXl5LDExkfj/+te/Zp7/OhqGdOJYrVbExsZ22bTmZL1eL5qbm4kpTx8L4vP50NLSQvw9Ho9qlZ8kSVx/u91O7t9msxHf5uZmuN1u4hv0V8uXayUQCMDlcpHrtra2kv9dgqj5Nzc3IyoqitxnbGys5vt0u91k7ZaWFjLuGPi/ClKPx0P8m5ubodfryb3ExsbCbDYrlwH+a+y00oJjlZXrMMZU3+O2tjYSE+I7tyBiEcEtiFhEcAsilo5sCQ+/349Lly6hoqJC+RCX5ORkXHfddUoZb7zxBhm02R0mTJiA22+/nWQt9u/fj3Xr1qFZMfRy+PDheP7550m3zNdff42srCyZBgDp6ek4ffq0UubCy5aMHDkSK1euxLBhw2T6hQsXUFRURF5Tt9uNsrIycv96vR4jR45U7Yp5/fXXkZKSopRx9913k5OIeUiShNLSUlL/wZtbUldXh8ceewzPPvusTLdYLFi/fj1Wrlwp0wGgoKAAO3bsUMo4e/as6n0WFBRg0aJFJCuyZcsW7Ny5k+zTfvzjH+NnP/tZx3d72ZRXHm63G9u3b8cf/vAH5UNc5s+fj8cee0wpo6GhAZcvX1bKmtm7dy+2bt1KRvq2traipqaGpI8sFgsGDhxINlk+n0910E24gttisSAxMREWxVkzQ4cOxaOPPkrOyqmoqEBOTg6OHj0q0202G1599VWMHDlSpqN9eI3aZi3YBtgVGhsbkZubi48++kimhzO4L1++TIb+AMDatWvx2muvKWVucNfV1ameSxQXF4f4+Hj1VCCP1tZWtmHDBpLCCWWLFy9WLhNWtm7dyhITE8l1w2XhajPjWThPEA4HdXV1bNasWeS6vKE8ly9fZtnZ2cTfYrGwp556SukeEt6U14KCAub1epXuXUYUTgkiGhHcgohFBLcgYul0Q+nxeLBz505s2bJFpjPG8PXXX+OcyrEbc+fOxc9//nOljOTkZAwZMkQp4+LFizh//jzZCPIoKSnBO++8Q2oz6uvrcebMGVJbwsNisZC6D7TXruTl5SllLsePH8dvf/tbMuXVbrdjyJAhJKtz/fXXY+XKlRg1apRMLysrwwMPPICDBw/K9OjoaDz77LOqtSXhwO124/XXX8eJEydkekxMDGbOnIkJEybIdJfLhb1795KThc1mMx5++GHVaa48Hn30UdVjRpYvX445c+aQDJezfU6MWifWf9OlbEkgEEBNTQ0uXrwo0yVJws6dO1WzKAkJCarpqR//+Mf4xS9+oZTx6quvorCwsMuFPlOmTMHdd99NBrcUFxdj7dq1aGpqkuk8kpOTsWfPHqWM6upq/OpXv1LKXFpbW3Hu3Dly/6NHj0Zubi4JyqioKNWBN7zg1uv1SE9PR3R0tEwPFzabDQsWLMCYMWNkenNzM3bv3k2C2GazYdasWbj11ltluk6nw4ABA9CvXz+ZHgpecA8aNAgJCQkkw5WdnY377ruv09KPLmVLeHi9XlZQUEB2uaFs2bJlymUYC9FmxrNwDeXR2mam1XiFUzx42ZJrbbw2s+rqarZgwQLiHx8fzwoKCpTu3YKXLeGZaDMTCMSGUhDJiOAWRCydbih5+Hw+7Nq1S9PZN9OnT8e9996rlLF371689dZbXf65ePbs2cjOzkZ8fLxMf/vtt7FgwQJSIxEdHY1hw4aRzUlCQgI2btwo0xBiQ+lyuVBaWkqyOjabDU6nk/zMfuONN2LVqlXkZ3aXy4XKykq0trbK9JqaGrz00kvkFOdAIIDS0lJyQrFWdDodhg0bRjamWjeUffr0wcKFC0lWJDhFVq3jZtCgQUhKSlLK13RD2e3gDgQCqK6u1nS08SeffKJ6wNLUqVNx++23k7QPj6SkJDidTlJ3wAvuYOGU0v/KlStYt26dTEOIVODJkyeRnZ1NgmzkyJH4zW9+g0GDBsn0YCpQmRU5deoUnn76aRw/flym9+3bF/fddx8GDx4s010uF5YsWYJTp07JdK0YjUY8//zz5MOmNRVoNBqRkpKC5ORkme5tPzTs9ddfl+kAsGzZMsybN08pc4M7HKnAbmdLuoPWEcZa4WVLxo8fL2tBClJeXk58EaK2pKSkhNntduI/efJkVlpaqnTnwhthnJaWxvbv3690Z40hThDWYmazmR06dEi5vObaEh6hhvJoPUFY1JYIBCEQwS2IWERwCyKWbgc3YwwNDQ0oKysjVltbq3QH2nfZaWlpxNR2xWhvbigvLyfr86y5uRlOp5Osn5iYiLNnzxL/CxcuEN+0tDQkJycT37L256W2vtoMFbTX5VRWVpJ1ampq0LdvX7JOamqqahZAr9dj0KBBxF+rXXfddSSjE1y/f//+xH/w4MGIVcyM+V+i29kSSZLw1ltv4ZlnnlE+hDlz5qjWkFy8eFE1uzJgwAA4nU5y0OfOnTvx0ksvdblWZMSIEZg3bx6ioqJkelVVFf74xz+SsQlxcXH45S9/KdPQ3jXyxBNPKGUMHDgQjzzyCAmQ2NhYDB06lFz3+PHjePrpp0lXz8CBA3HXXXfB6XTKdKvVivT0dBJQkiThxIkTpFBMK3q9HqNGjSLZm2CbWX19vUw3mUxwOp1drhUJdTz2pk2bsHz5cqXMzZbwOnG6ylVlS0LVloSrE4d34BPPZs2axerq6pTLXPMRxjwOHDjAMjIyyDq8Tpz/dUS2RCDoIURwCyIWEdyCiKUjuIPz35qammTW3D5rTwter5es0x0LBAKw2Wyw2+1dMpPJhJaWFrKOx+NBTEwM8VdurLpLcEah8roul4vUoYQiEAigtbWVrBPKtKyvlUAgALfbTa7Z3NxMGjOCWK1W8jrb7XYEAgGyTlNTU8dMQKV1dyP533Q6wthiseDee+9Fdna2TPf5fNiyZQuWLVsm09E+7yI1NVUpa+b73/8+7rjjDtKmxePYsWPYvn07qf1wOp1YtWoVqUewWCyk1QsATp8+jeuvv14pY9y4cdi3bx/JZhw7dgz5+fmoqqqS6S0tLaisrCT3k5GRgcLCQkyePFmmV1ZWqo4wDsWbb74Zltdajfr6ejz77LP429/+JtNjY2OxcOFCUgQXCARw4cIFVFdXy3QA2LFjB/bt26eUce+992LatGlKGSkpKUhMTCQZtK4iy5bwDnyKiopiubm5sp0o6yRbEi7TeuCT1toSHlqzJdd6bkkoO3XqlHKZsBHOThxxPLZAEEZEcAsiFhHcgohFBLcgYunIlng8HqxZs4a0jel0OsTFxZFDfwwGA26//XY8/PDDMj0U27dvVz1giUdwcqcyy8Fj4sSJWLFiBUnxlZaWIicnp8vDegYMGIAXX3xRKaOsrAyrV6+G2+2W6TfccANWrlxJOlN4nDlzBlu2bMHJkydlutfrRXV1NUm92mw2vPLKK/jOd74j0wFg4cKFZKaMVvr06YONGzeSOSQ1NTXIy8vDtm3bZLper0d8fDwcDodMN5vNWLlyJZkKCwC1tbWkQwrtXVVxcXFK+arpUraEZ905HpvXiRMu01pbwrNvqhOHZ6GmvF7L47F52RKedWfK67VCZEsEEY0IbkHEIoJbELGI4BZELJ1mS0Jht9vJYJxQZGVlYcmSJUpZMzt27MDvf/970jkSFRWFhIQEUo8wfPhwbN68WfXsGDWqqqpw//33K2UMGzYMmzZtIrUuZrMZiYmJpNjnyJEjyM/PxxdffCHThw0bhmXLlqlmP9TQ6XTo378/6QBC+712NQvEQ6/XIyEhgQzr4WVLQuFwOEjtTTjJzc3Fgw8+SLqelFxVtqQ7xpvyqhWtZ+Jc69oSHv/rnThasyU9YWLKq0AgvnMLIhkR3IKI5ZoEt16vh9lsJsb7GV2SJLS1tXXZAoEATCYTWZ9nRqMRXq+XrMPrJtHpdGSN4DpqBAIB1fV9Ph85DBT4v64nn89H/Hubeb1eMg6juxgMBvJ6ms1msvnvDEmSVF9rSZLIa31V2RIeWVlZWLVqlVJGv379VLtGXnvtNTz33HPcYFMyadIk3HXXXbArzsThUVFRgaeeeopkFZKTk/HXv/5VpqH9tVBOYEX7KOThw4eTD+mxY8ewdu1a1U6c8+fPk06c6OhopKamkhqY3oYkSaiqqgrLqc8rVqwgI48B4IknnsCuXbuUMpeBAweiX79+5EPxk5/8BI888gjM/3U89jXJlmidWxKuM3F48GpLeHNLtKK1E+fbaFrnlmi1nJwc2aRgkS0RRDQiuAURiwhuQcTSEdw6nQ7R0dFwOBxXbcqfcTvDYrGQNUKZzWYjGwq0F/tfuXIF9fX1Mmvq4iDNzpAkSXV9t9sNu91O7tNut5PNZyiCMzyU64QytdcB7Q0ISl+Hw6F6PzqdDjExMcRXq8XFxamWCHSHqKgosr7D4VCdgsujI1vi9/tx8uRJlCkOG+oOQ4YMwejRo5UylzNnzuCrr77qctopNTUVI0aMIC/kZ599hs2bN5NpqA0NDdi/fz8ZYON0OlWP9+ZRVlaGX//616QTJykpCZmZmSR7c/LkSbz44os4e/asTOfRv39/LF++nJw4HIpFixbh0qVLShkvvvgiOWBJkiTk5eWR9zgmJgZLly7FTTfdJNO14vP58Morr6hmoLROeX3ooYcwY8YM8mF8+eWXsWfPHpJZy8nJweOPP94R/Fc15bU3wptbwjOt2RKtnTi82hKe8c7ECQWvE6e8vFzpyjweDxs/fjzx5XXiaKUnprzm5uayqKgo4i+yJYJvFSK4BRGLCG5BxNIR3IwxtLS0oKampteb1ummRqMRCQkJSExMlFlcXBxZO5S1tLSgb9++qusoNz7dwe/3o6GhgVy3traWe7pyfHw8uZ/ExETuOsoShFAEJ7Mq17l8+TIpKegMXmwZDAZy74mJidxmBJvNRnwTExMRExNDzlXqyJb4fD4UFRXh3XfflTn0RqZMmYKsrCzS8cE7QXjw4MFYvXo1KXzyeDw4fPiwTAtFTEwMRo0aRQI5KSkJU6dOJfdz8OBBLFmyBEePHpXpPOx2O6ZOnUqyHFarFatWrSInCwPArl27VFOdJSUlaGtrk2l+vx9///vfSa2Iw+HAtm3bMHv2bJne1NSEXbt2keOxbTYbZs+ejenTp8v0UGfi3HTTTaqdR2ntB2wpmThxIm644QaS6jx8+DC+/PJL8iEdNWoUxo4d2/HeXLPakmttvNoSXraE14nDO0GYZ+HqxNFqoeaW8HA6nWQdnvGyJbxOHN6U11DZEp6JKa8CQTcQwS2IWERwCyKWLgW31WpFfHx8j1t0dDTZAXcHSZJQX1+Puro6mTU0NChdgfYaD+W9xMfHIzY2Niz3w0Ov1yM2NpZc1+FwkM1wkIaGBvK86urqNGWTeOj1ethsNtX70VLjgfYGDeU68fHx8Pv95N7r6urg8XhIZ41WOu3EMZlMyMzMxJ133inTe4Li4mK89957JO20YMECbNy4kWQVeNmSpKQkZGVlkSxHU1MTtm/fLtMAICEhAb/5zW+UMpKSkjB37tyObo/O0JotSUhIwP33348hQ4bIdLPZjLlz55LnCwC//e1vVY8j//Of/4zm5malrAovW+JyuXDw4EF8+eWXMt1qteKmm27CmDFjZHqobMmcOXNUz76pra1FY2OjUsbdd9+NKVOmkPesq3QpW8I7E6cn4J0grDVbotV4U161ojVbEs7aEi3Gy5ZoJVS2JFy1JV1FZEsEEY0IbkHEIoJbELF0O7gZY5AkCR6P56qNN98jXOh0Olgsli4bb8MYCATIvYcyr9er6XkxxuD1esk6ocxkMpH7D2Vq2Z7gHBXl2t0xXsMJb33ee8PaT7RWmtp8Eh6dZkuioqKwdOlSbNy4Uab7/X4cPHgQb731lkzvDpmZmbj99tvJlNTNmzfjscceI9NctWZLUlJSsGTJEm46TUlcXJzquS6VlZXYsmULPF08LvzSpUvYt28fampqlA+p0qdPH9x2220YMGCA8iEu/fr1I68bD0mSUFhYiMrKSplusVjwwx/+EGlpaTJdK36/H/v378e///1v5UOYNm0aMjIylDLi4uJU57c0NDSgtbWVBPLMmTPxve99j/sHKMhVZUvCeYLwihUrZF0UQcKVLeHVlmiF14nzTZqWE4R5nTjfpPFqS7Kzs5nRaCT+YsqrQHA137kFgt6OCG5BxCKCWxCxdDtb4vP5sGXLFixbtkymd4cVK1Zg/fr1pBgnXNmSpKQk3HPPPaROIT4+HmvWrJFpaK93WLdunVJGdXU1du/eTVq+Bg8ejPnz55NTlnlUVVVh9+7dZGZK3759MX/+fFJbEgotZ+LwztZxuVz4y1/+ghMnTsh0m82GO++8ExMnTpTpLpcL7733Hj755BOZbjQaMXPmTNUakqKiIhQXFytlTJs2DTfeeKNSxscff4zjx4+TArANGzZg6dKlnQ5++tZkS3jGm1vCOxOHZ7y5JTx4Jwhf69oSs9nMDh06pFyC1dXVsVmzZhH/xMREtnXrVqU7u3z5MsvOzib+oU4QXrZsGfHvjolsiUAgvnMLIhkR3IKIRQS3IGKJqGxJeXk59u3b1+XaD5/Ph9LSUqUMs9mMoUOHKmUuycnJuPXWW9GnTx+ZfvbsWezYsYPUctTW1uKTTz7B119/LdPT0tKwfft23HzzzTLd4/GgoKAA58+fl+kAMHTo0E7rLIIYDAbMmTMH/fr1k+kejwf79u1DeXm5TPf7/aiuribteB6PByUlJeTcIIvFgvXr12PlypUyHQCWL1+OgoICpayZ7373uxg9ejSpE5o+fTruuOOOjjqbiMuWaIU3t6S3deI0NjaycePGEX9orC3RCm9uCc96IlvCMzHlVfCtQgS3IGIRwS2IWERwCyKWbmdL/H4/jh8/jn/+858yvTtkZGRg0qRJZAesNVuilXPnzqnWcaSnp+P06dNKGefPn0dhYWGXszGXLl1CcXExmSsyaNAgZGVlkWv36dMHP/jBD0gnjtfrxZtvvqna0VNRUUFqXQAgPz8fffv2VcqaqKmpQV5eHrZt2ybTo6OjcdtttyEzM1OmGwwGTJo0CWPHjpXpCJEtycrKwve+9z2ljN27d6ueY3THHXcgMzOTZIjGjRuHiRMndsTQVWVLAoEAkySJeb3eqzZJklggEFBeotdlSw4fPswcDgczGo1dMoPBQNYGwMaMGcOKi4vJ6+D1epnf71delgUCAebz+Yiv1+tlw4cPJ9c1Go2qZ+JohZctcTgc7Omnnyb3Enwv1eBlS4LzSZT26KOPqnbi/O53v2MNDQ3EXxlDV5Ut0el0MBgMMJlMV20Gg0G1cbW3EWyK7qrxmmV1Oh2MRiN5HUwmE5lH3Zm/3+8n1+1qlWB3CfXeKysvO4O3jtrrgBD+ajGkvoJAEAGI4BZELCK4BRFLp9kSo9GI8ePHk51xT3DkyBHs37+fZCd42ZIvv/wSO3fuJCf88giODFbicDjw8MMPK2UcPnwYt9xyC5mempqainvuuafL2Qm/3w+32x2W78a8I7jVDsUyGAx45JFHkJKSItNdLhd27dpFprm6XK6Ojpj/xmq1YsqUKRg3bpxMD8VHH32kev5QYWEhHn30UaWMDz74AEePHiXPITMzE+PHj4epk1ktvoDUeXCjPcA7W+xaIEmSapqLF9x79uzBww8/TNrMeKSmpqoOkNHpdKqnafGCe+LEifjTn/6E6667Tqbz+Pzzz5Gbm4uSkhLlQ5r57LPPVIfpjB07lhRamc1mfPTRRyQor1y5goULF+Kdd96R6cFJVGobY5PJRFK3ofD5fKofZl5we71eVf/gdZWbRyW+gNS1ryWSJMHtdve4qQV2KIJ/EbtqHo8H0dHRxNQCOxQGgwFWq5WswzOz2Qyfz0fupztmsVjI+tHR0fB4PMTX7XaTv4RoD2Kv10t8PZ2MR1P6hzK1QA2F2Wwmzyk6Ohomk6nTwA7SpeAWCP4XEcEtiFhEcAsilo4NpSRJeP/991VnS/Q2JkyYgBkzZpDpoCdOnMDOnTvJGTo8HA4HVq9erZS5VFVV4YUXXiAn8zqdTsybN6/Lc0suXLiAoqIiVFRUKB/STE5ODhITE5UyNmzYQDbWBoMBixcvVs2W7Nixg2RLeoK77roLkydPVspXjSxbwhjr+Cm3t2MwGFR3zMH7V4695RGcDd1VAoGA6ixxvV4Po9HI/clYSSAQgCRJqps7rZjNZtXrtrW1kfvU6XSqP20Hywp4m8drSfCn83AjC26BIJLocipQIPhfROf1+8RfbkHE4WN+/D8I+WNzTdBfZAAAAABJRU5ErkJggg==",
-      "https://ilovegohyang.go.kr/upload/featured/6152/202612070950030719.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "[영암군] 영암매력한우기찬랜드점 몸보신세트",
+        "points": 30000,
+        "code": "G2000008524"
+      },
+      {
+        "name": "[영암군]월출산 기찬된장 1kg",
+        "points": 30000,
+        "code": "G2000005515"
+      },
+      {
+        "name": "[영암군] 월출산 기찬고추장 1kg",
+        "points": 30000,
+        "code": "G2000005571"
+      }
     ]
   },
   "6141": {
@@ -1580,15 +1567,9 @@
     "hash": "fa5a9ecf4fcff2fe",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "12190",
-    "region": "전남광주통합특별시 광양시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/editor/20261201/f1b00efb-b52b-43ff-9314-f077cbb736db0/editor.png",
-      "https://ilovegohyang.go.kr/upload/featured/6169/202612011108010942.png"
-    ]
+    "note": "네이버페이 1만 원 추첨",
+    "category": "other",
+    "reason": "reviewed"
   },
   "6168": {
     "id": "6168",
@@ -1597,17 +1578,30 @@
     "start": "20261201",
     "end": "20261214",
     "hash": "07c4991973fea8eb",
-    "quota": null,
+    "quota": 500,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
+    "note": "추가 선착순 500명(포스터)",
+    "category": "firstcome",
+    "reason": "reviewed",
     "locgov": "48850",
     "region": "경상남도 하동군",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/editor/20261201/2e108d94-e01a-4a35-ab0a-61745cdcfe8d0/editor.png",
-      "https://ilovegohyang.go.kr/upload/editor/20261201/68cb8fd7-02ab-4cbc-b335-36e20f3e5d9e0/editor.png",
-      "https://ilovegohyang.go.kr/upload/featured/6168/202612011055480795.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "지리산청학농협 실속건나물 6종세트",
+        "points": 30000,
+        "code": "G2000008578"
+      },
+      {
+        "name": "[경상남도 하동군]일구다 하동 녹차 세작, 황차, 홍차, 잭살차 中 택 1",
+        "points": 30000,
+        "code": "G2000014781"
+      },
+      {
+        "name": "(경상남도 하동군)국내산 자연산 재첩진국 500g*5팩",
+        "points": 30000,
+        "code": "G2000011396"
+      }
     ]
   },
   "6214": {
@@ -1619,14 +1613,9 @@
     "hash": "2d11af58eee91632",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "51110",
-    "region": "강원특별자치도 춘천시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6214/202612070848030245.jpg"
-    ]
+    "note": "포스터에 네이버페이 행사 없음(홍보물)",
+    "category": "other",
+    "reason": "reviewed"
   },
   "6194": {
     "id": "6194",
@@ -1637,6 +1626,36 @@
     "hash": "e6ac9afc7fbfdb85",
     "quota": null,
     "flags": [],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
+  "6230": {
+    "id": "6230",
+    "name": "[충북도청] 고향사랑기부제 답례품 증량 이벤트(한돈,햅쌀)",
+    "host": "충청북도 도민소통과",
+    "start": "20261201",
+    "end": "20261215",
+    "hash": "878acfb7aeddcdf8",
+    "quota": 1000,
+    "flags": [
+      "예산 소진 시 조기 종료"
+    ],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
+  "6233": {
+    "id": "6233",
+    "name": "3만원🍀추가증정🎁하나 더! 👀🎉(전북도청)",
+    "host": "전북특별자치도 - 도청★👍",
+    "start": "20261207",
+    "end": "20261215",
+    "hash": "4c8b9ad9ad37d3f2",
+    "quota": null,
+    "flags": [
+      "지정(특정)사업 기부"
+    ],
     "note": "",
     "category": "none",
     "reason": ""
@@ -1652,6 +1671,19 @@
     "flags": [],
     "note": "",
     "category": "other_amount",
+    "reason": ""
+  },
+  "6228": {
+    "id": "6228",
+    "name": "[이벤트] 굿바이 2026! 양평군 고향사랑기부하고 인기 답례품 하나 더 받아가세요 (12.7.~12.25.)",
+    "host": "양평군청",
+    "start": "20261207",
+    "end": "20261225",
+    "hash": "904391aee510e43c",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "none",
     "reason": ""
   },
   "6143": {
@@ -1766,14 +1798,9 @@
     "hash": "3e7e80364984fd1e",
     "quota": 200,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_amount",
-    "locgov": "26380",
-    "region": "부산광역시 사하구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6161/202612010944240810.jpg"
-    ]
+    "note": "선착순 200명 1만 원(포스터)",
+    "category": "other",
+    "reason": "reviewed"
   },
   "6164": {
     "id": "6164",
@@ -1851,9 +1878,9 @@
     "id": "6195",
     "name": "🎁선착순 2,000명 네이버페이 포인트 2만원🎁 【의정부시 고향사랑기부제 연말 깜짝!!! 선물 이벤트】",
     "host": "경기도 의정부시",
-    "start": "20261204",
+    "start": "20261207",
     "end": "20261231",
-    "hash": "807317f1c299ad1d",
+    "hash": "bb4ec349670d66ba",
     "quota": 2000,
     "flags": [
       "답례품 주문 필요",
@@ -1880,6 +1907,41 @@
         "name": "[화려한우] 1++ 한우 생불고기 600g  + 선착순 300명 한우 생불고기 300g",
         "points": 30000,
         "code": "G2002044818"
+      }
+    ]
+  },
+  "6231": {
+    "id": "6231",
+    "name": "[선착순 200명 네이버페이 2만원 증정] 12월 연말맞이 달서구 고향사랑기부제 이벤트",
+    "host": "대구광역시 달서구",
+    "start": "20261207",
+    "end": "20261213",
+    "hash": "83ff0c0e3b3a120c",
+    "quota": 200,
+    "flags": [
+      "위기브 가능"
+    ],
+    "note": "",
+    "category": "firstcome",
+    "reason": "",
+    "locgov": "27290",
+    "region": "대구광역시 달서구",
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "황금은행빵 ( 6개입 x 2박스 ) 수제 사과파이 대구 시그니처 디저트",
+        "points": 30000,
+        "code": "G2000012094"
+      },
+      {
+        "name": "대구 삼천갑자동방주 18%",
+        "points": 30000,
+        "code": "G2000013232"
+      },
+      {
+        "name": "요뽀끼(컵/파우치 5가지맛 세트)",
+        "points": 30000,
+        "code": "G2000020488"
       }
     ]
   },
@@ -1915,14 +1977,14 @@
     "mall_ok": true,
     "gifts": [
       {
+        "name": "외할매 청국장 200g 10개",
+        "points": 30000,
+        "code": "G2000020152"
+      },
+      {
         "name": "[경남양산시] 인덕션 만능요리웍 32cm",
         "points": 30000,
         "code": "G2000020302"
-      },
-      {
-        "name": "[경남양산시] 퀸센스 인덕션 스텐냄비",
-        "points": 30000,
-        "code": "G2000020314"
       },
       {
         "name": "[경남 양산시]천성산 약용도라지 인후단/발효숙성분말/발효숙성 차",
@@ -2046,16 +2108,30 @@
     "start": "20261205",
     "end": "20261215",
     "hash": "31d510c0b56994b0",
-    "quota": null,
+    "quota": 100,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "10만 원 이상 기부 100명 선착순",
+    "category": "firstcome",
+    "reason": "reviewed",
     "locgov": "27170",
     "region": "대구광역시 서구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/editor/20261206/f206bb52-e87f-4252-9f14-a82bc95ace850/editor.png",
-      "https://ilovegohyang.go.kr/upload/featured/6209/202612061323060336.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "[대구 서구] [정화실업 수노은] 한글 스카프",
+        "points": 30000,
+        "code": "G2000007172"
+      },
+      {
+        "name": "[대구 서구] [정화실업 소브라노] 울 머플러",
+        "points": 30000,
+        "code": "G2000007229"
+      },
+      {
+        "name": "[대구 서구] [정화실업 소브라노] 리버시블 체크 주머니 숄",
+        "points": 30000,
+        "code": "G2000007282"
+      }
     ]
   },
   "6210": {
@@ -2064,11 +2140,10 @@
     "host": "부산광역시 사상구",
     "start": "20261207",
     "end": "20261215",
-    "hash": "66511f22a45310be",
+    "hash": "4918c0a354895998",
     "quota": null,
     "flags": [
-      "SMS 수신 동의 필수",
-      "지정(특정)사업 기부"
+      "SMS 수신 동의 필수"
     ],
     "note": "",
     "category": "other_amount",
@@ -2080,35 +2155,35 @@
     "host": "전남광주통합특별시 동구",
     "start": "20261201",
     "end": "20261215",
-    "hash": "f26569da4a2aaacb",
+    "hash": "c046616267727319",
     "quota": null,
     "flags": [
       "SMS 수신 동의 필수",
       "지정(특정)사업 기부"
     ],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "자치단체 기부 10만 원 이상 전원(특정사업 기부 제외)",
+    "category": "all",
+    "reason": "reviewed",
     "locgov": "12210",
     "region": "전남광주통합특별시 동구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6217/202612070933350654.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "[1+1 이벤트] 2026미슐랭 맛집 마한지 수제양념 돼지갈비 3인분 구성(750g)",
+        "points": 30000,
+        "code": "G2002039592"
+      },
+      {
+        "name": "[추가증정 EVENT]  한우비 한우1등급 채끝구이용 400g(300g+100g)",
+        "points": 30000,
+        "code": "G2002020378"
+      },
+      {
+        "name": "추가증량*돼지고기세트2.3Kg(삼겹살700g+목살1.1Kg+찌개용돼지고기500g/국내산)",
+        "points": 30000,
+        "code": "G2002042329"
+      }
     ]
-  },
-  "6218": {
-    "id": "6218",
-    "name": "3만원🍀추가증정🎁하나 더! 👀🎉(전북도청)",
-    "host": "전북특별자치도 - 도청★👍",
-    "start": "20261207",
-    "end": "20261215",
-    "hash": "4c8b9ad9ad37d3f2",
-    "quota": null,
-    "flags": [
-      "지정(특정)사업 기부"
-    ],
-    "note": "",
-    "category": "none",
-    "reason": ""
   },
   "6219": {
     "id": "6219",
@@ -2116,7 +2191,7 @@
     "host": "부산광역시 시민주권협치과",
     "start": "20261207",
     "end": "20261231",
-    "hash": "78ae22e71b7cddcc",
+    "hash": "2ac1a0afdc758f6e",
     "quota": null,
     "flags": [
       "지정(특정)사업 기부"
@@ -2124,6 +2199,45 @@
     "note": "",
     "category": "other_amount",
     "reason": ""
+  },
+  "6222": {
+    "id": "6222",
+    "name": "연말정산 세테크는? 동대문구 고향사랑기부 특별 이벤트",
+    "host": "동대문구",
+    "start": "20261207",
+    "end": "20261226",
+    "hash": "fd1d92ba0ceedfc6",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "other_amount",
+    "reason": ""
+  },
+  "6223": {
+    "id": "6223",
+    "name": "♥무주군 최대 15만원의 혜택 네이버페이 2만 원 증정♥",
+    "host": "무주군 자치행정과",
+    "start": "20261130",
+    "end": "20261213",
+    "hash": "b6b88de86e79927c",
+    "quota": null,
+    "flags": [],
+    "note": "1,000명 랜덤추첨(포스터)",
+    "category": "draw",
+    "reason": "reviewed"
+  },
+  "6229": {
+    "id": "6229",
+    "name": "[충남 공주시] 알밤한우, 배달의민족 2만원 더드림",
+    "host": "충청남도 공주시",
+    "start": "20261207",
+    "end": "20261215",
+    "hash": "3a1b8372740c9d84",
+    "quota": null,
+    "flags": [],
+    "note": "배달의민족 2만 원 추첨, 네이버페이 아님",
+    "category": "other",
+    "reason": "reviewed"
   },
   "6220": {
     "id": "6220",
