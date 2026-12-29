@@ -401,14 +401,11 @@
     "hash": "1fb318b2377d0275",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "content_changed",
+    "note": "본문: 네이버페이 이벤트 마감(12/24 대상자 발송 완료), 답례품 증량만 12/31까지",
+    "category": "closed",
+    "reason": "reviewed",
     "locgov": "44180",
-    "region": "충청남도 보령시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6304/202612160840480857.png"
-    ]
+    "region": "충청남도 보령시"
   },
   "6319": {
     "id": "6319",
@@ -496,13 +493,28 @@
     "hash": "350f57a71970b04c",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "본문: 12/29~12/31 10만 원 이상 기부 시 2만 원 전체 증정, 1인 1매, 1월 중 문자 발송",
+    "category": "all",
+    "reason": "reviewed",
     "locgov": "12300",
     "region": "전남광주통합특별시 북구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6298/202612221010200215.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "건우축산 한돈삼겹살 1.2kg 또는 목살 1.4kg",
+        "points": 30000,
+        "code": "G2002012169"
+      },
+      {
+        "name": "[태성] 양념돼지갈비",
+        "points": 30000,
+        "code": "G2002042369"
+      },
+      {
+        "name": "★[광주축협] 한우등심 1등급 300g",
+        "points": 30000,
+        "code": "G2002040578"
+      }
     ]
   },
   "6365": {
@@ -751,14 +763,28 @@
     "flags": [
       "위기브 가능"
     ],
-    "note": "",
-    "category": "review",
-    "reason": "content_changed",
+    "note": "포스터: 12/21~12/30, 기부 완료 순 선착순 지급·예산 소진 시 조기 종료(인원 미기재), SMS 수신 동의 필수",
+    "category": "firstcome",
+    "reason": "reviewed",
     "locgov": "12740",
     "region": "전남광주통합특별시 고흥군",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/editor/20261221/2ddd7f48-04bc-402f-b9b5-dbc16d3eedef0/editor.png",
-      "https://ilovegohyang.go.kr/upload/featured/6346/202612281334310683.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "[고흥군]불로초 세트(석류/유자/매실) 퓨레 300g×3",
+        "points": 30000,
+        "code": "G2000019869"
+      },
+      {
+        "name": "[전남 고흥군] 고흥분청철화갈대컵",
+        "points": 30000,
+        "code": "G2000021195"
+      },
+      {
+        "name": "[전남 고흥군] 고흥소방서 주택화재 안전꾸러미",
+        "points": 30000,
+        "code": "G2000021561"
+      }
     ]
   },
   "6378": {
@@ -849,13 +875,28 @@
     "flags": [
       "답례품 주문 필요"
     ],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "포스터·본문: 12/29~12/31 10만 원 이상 기부 1만 원 + 답례품 신청 시 1만 원 추가(총 2만 원), 12/31까지 신청 완료분, 1/15 지급 예정",
+    "category": "conditional",
+    "reason": "reviewed",
     "locgov": "52110",
     "region": "전북특별자치도 전주시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6395/202612281512180830.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "길상일품 수제돌도장",
+        "points": 30000,
+        "code": "G2000002312"
+      },
+      {
+        "name": "검은콩미숫가루블랙빈",
+        "points": 30000,
+        "code": "G2000007252"
+      },
+      {
+        "name": "어울진 쌀눈쌀 현미 누룽지 [전주농협]",
+        "points": 30000,
+        "code": "G2000017492"
+      }
     ]
   },
   "6396": {
@@ -869,13 +910,28 @@
     "flags": [
       "SMS 수신 동의 필수"
     ],
-    "note": "",
-    "category": "review",
-    "reason": "no_mode",
+    "note": "포스터·본문: 12/29~12/31 10만 원 이상 기부자 모두 2만 원(자동 참여), SMS 수신 동의, 1월 중 문자 발송",
+    "category": "all",
+    "reason": "reviewed",
     "locgov": "12210",
     "region": "전남광주통합특별시 동구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6396/202612290958340306.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "미슐랭 맛집 마한지 수제양념 돼지갈비 3인분 구성(750g)",
+        "points": 30000,
+        "code": "G2002039592"
+      },
+      {
+        "name": "[증량] 한돈 세트 최대 1.8kg",
+        "points": 30000,
+        "code": "G2002042329"
+      },
+      {
+        "name": "한우비 한우1등급 안심구이용 250g",
+        "points": 30000,
+        "code": "G2002016403"
+      }
     ]
   },
   "6401": {
@@ -902,14 +958,9 @@
     "hash": "2d11af58eee91632",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "51110",
-    "region": "강원특별자치도 춘천시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6402/202612290949390762.png"
-    ]
+    "note": "포스터: 답례품 소개만, 네이버페이 지급 없음",
+    "category": "other",
+    "reason": "reviewed"
   },
   "6394": {
     "id": "6394",
@@ -952,6 +1003,21 @@
     "category": "none",
     "reason": ""
   },
+  "6403": {
+    "id": "6403",
+    "name": "[전북도청] 특정기부 「가정위탁 아동용품 구입비 지원」, 「내 고향 서가 채우기」에 많은 관심 부탁드립니다.",
+    "host": "전북특별자치도 - 도청★🤩🍀",
+    "start": "20261229",
+    "end": "20270108",
+    "hash": "cce910ad8a38a5d8",
+    "quota": null,
+    "flags": [
+      "지정(특정)사업 기부"
+    ],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
   "6398": {
     "id": "6398",
     "name": "💝네이버페이 최대 2만원 쿠폰, 답례품 더!(5차)💝",
@@ -961,14 +1027,9 @@
     "hash": "8505742aad49c3ac",
     "quota": 4000,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "ambiguous",
-    "locgov": "12130",
-    "region": "전남광주통합특별시 여수시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6398/202612281713560200.png"
-    ]
+    "note": "본문: 선착순 4,000명은 1만 원, 나머지 1만 원은 선착순 인원의 25% 추첨 — 2만 원은 추첨 당첨 시에만",
+    "category": "draw",
+    "reason": "reviewed"
   },
   "6399": {
     "id": "6399",
@@ -979,13 +1040,8 @@
     "hash": "e8915615586aea81",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "12790",
-    "region": "전남광주통합특별시 해남군",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6399/202612282001480814.jpg"
-    ]
+    "note": "포스터: 해남미소 꾸러미 30명 추첨, 네이버페이 없음",
+    "category": "other",
+    "reason": "reviewed"
   }
 }
