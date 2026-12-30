@@ -724,19 +724,19 @@
     "mall_ok": true,
     "gifts": [
       {
-        "name": "[영암군]월출산 기찬된장 1kg",
-        "points": 30000,
-        "code": "G2000005515"
-      },
-      {
         "name": "[영암군] 월출산 기찬고추장 1kg",
         "points": 30000,
         "code": "G2000005571"
       },
       {
-        "name": "[영암군] 영암매력한우기찬랜드점 몸보신세트",
+        "name": "[영암군]월출산 기찬된장 1kg",
         "points": 30000,
-        "code": "G2000008524"
+        "code": "G2000005515"
+      },
+      {
+        "name": "[영암군] 영암열매농원 국내산 재래종 무화과 착즙 원액 100g*20개",
+        "points": 30000,
+        "code": "G2000007733"
       }
     ]
   },
@@ -828,13 +828,28 @@
       "SMS 수신 동의 필수",
       "예산 소진 시 조기 종료"
     ],
-    "note": "",
-    "category": "review",
-    "reason": "content_changed",
+    "note": "포스터·본문: 12/29~12/31 10만 원 이상 기부자 모두 2만 원(자동 참여), 예산 소진 시 조기 종료, SMS 수신 동의, 1월 중 문자 발송",
+    "category": "all",
+    "reason": "reviewed",
     "locgov": "12210",
     "region": "전남광주통합특별시 동구",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6396/202612291931410780.png"
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "미슐랭 맛집 마한지 수제양념 돼지갈비 3인분 구성(750g)",
+        "points": 30000,
+        "code": "G2002039592"
+      },
+      {
+        "name": "[증량] 한돈 세트 최대 1.8kg",
+        "points": 30000,
+        "code": "G2002042329"
+      },
+      {
+        "name": "[특가 이벤트]명장 신경식 서석 잉어 은목걸이, 노리개(4만5천원→3만원)",
+        "points": 30000,
+        "code": "G2002044874"
+      }
     ]
   },
   "6401": {
@@ -917,14 +932,9 @@
     "hash": "8c248b35b8ad3183",
     "quota": 4000,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "content_changed",
-    "locgov": "12130",
-    "region": "전남광주통합특별시 여수시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6398/202612281713560200.png"
-    ]
+    "note": "본문: 선착순 4,000명은 1만 원, 나머지 1만 원은 선착순 인원의 25% 추첨 — 2만 원은 추첨 당첨 시에만",
+    "category": "draw",
+    "reason": "reviewed"
   },
   "6399": {
     "id": "6399",
@@ -948,13 +958,8 @@
     "hash": "2d11af58eee91632",
     "quota": null,
     "flags": [],
-    "note": "",
-    "category": "review",
-    "reason": "image_only",
-    "locgov": "51110",
-    "region": "강원특별자치도 춘천시",
-    "posters": [
-      "https://ilovegohyang.go.kr/upload/featured/6406/202612300916270788.png"
-    ]
+    "note": "포스터: 네이버페이 언급 없음 — 세액공제·답례품 6종 안내만(12/30 하루)",
+    "category": "other",
+    "reason": "reviewed"
   }
 }
