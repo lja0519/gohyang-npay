@@ -1,0 +1,213 @@
+{
+  "5832": {
+    "id": "5832",
+    "name": "[논산시x신한카드] 고향사랑기부하고 이벤트 추가 혜택 받으세요!",
+    "host": "논산시 자치행정과 / 신한카드",
+    "start": "20261104",
+    "end": "20271231",
+    "hash": "cc14101482e432b8",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
+  "5955": {
+    "id": "5955",
+    "name": "부여군 고향사랑기부제 롯데리조트 숙박권 증정 이벤트",
+    "host": "부여군",
+    "start": "20261110",
+    "end": "20270131",
+    "hash": "cd94cd034a87b7e7",
+    "quota": 50,
+    "flags": [],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
+  "3538": {
+    "id": "3538",
+    "name": "창원시 ＆신한카드 고향사랑기부제 캐시백 이벤트 행사",
+    "host": "창원시 ＆신한카드",
+    "start": "20270101",
+    "end": "20270131",
+    "hash": "8c0043002d2298c2",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
+  "6410": {
+    "id": "6410",
+    "name": "정선군 고향사랑기부제 아듀2026 이벤트 당첨자 발표",
+    "host": "정선군",
+    "start": "20261230",
+    "end": "20270111",
+    "hash": "b1790809a51969d2",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
+  "6351": {
+    "id": "6351",
+    "name": "시흥시 고향사랑기부제 송구영신 기부 특별이벤트",
+    "host": "시흥시 주민자치과",
+    "start": "20261222",
+    "end": "20270105",
+    "hash": "6b80877b9ce95182",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "draw",
+    "reason": ""
+  },
+  "6335": {
+    "id": "6335",
+    "name": "🎁〔경남 함안군〕 함안愛 기부하고, 연말 2만원 혜택(선착순 900명)",
+    "host": "경남 함안군",
+    "start": "20261219",
+    "end": "20270102",
+    "hash": "a567cafed830f497",
+    "quota": 900,
+    "flags": [],
+    "note": "",
+    "category": "firstcome",
+    "reason": "",
+    "locgov": "48730",
+    "region": "경상남도 함안군",
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "아시랑 보리 한우 [함안축산농협]",
+        "points": 30000,
+        "code": "G2000007624"
+      },
+      {
+        "name": "[함안 전통주] 일월삼주-이주(약주) 14.2%, 375ml, 2병, 전용잔 2병",
+        "points": 30000,
+        "code": "G2000022764"
+      },
+      {
+        "name": "함안 파수 곶감(수시1형)",
+        "points": 30000,
+        "code": "G2000005017"
+      }
+    ]
+  },
+  "6342": {
+    "id": "6342",
+    "name": "[총 1,550명] 새해 복(福) 듬~뿍! 목포 사랑기부제 새해맞이 이벤트",
+    "host": "전남광주통합특별시 목포시",
+    "start": "20261221",
+    "end": "20270108",
+    "hash": "c95b2dcd7c4d69f3",
+    "quota": null,
+    "flags": [
+      "SMS 수신 동의 필수"
+    ],
+    "note": "",
+    "category": "firstcome",
+    "reason": "",
+    "locgov": "12110",
+    "region": "전남광주통합특별시 목포시",
+    "mall_ok": true,
+    "gifts": [
+      {
+        "name": "★이벤트★ [목포시]팔도홍어 국산홍어 600g + 홍어애",
+        "points": 30000,
+        "code": "G2000008015"
+      },
+      {
+        "name": "★이벤트★ 손질 목포 먹갈치 4마리(+삼채고등어 1미 증정)",
+        "points": 30000,
+        "code": "G2002016346"
+      },
+      {
+        "name": "[목포시]HACCP 인증 가시 제거 왕특대 삼채 고등어",
+        "points": 30000,
+        "code": "G2002009383"
+      }
+    ]
+  },
+  "6408": {
+    "id": "6408",
+    "name": "「2026년 마지막 나눔, 2027년 첫번째 행운」연말연시 특별 이벤트",
+    "host": "하동군청",
+    "start": "20261230",
+    "end": "20270103",
+    "hash": "ce38f42636d27997",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "review",
+    "reason": "image_only",
+    "locgov": "48850",
+    "region": "경상남도 하동군",
+    "posters": [
+      "https://ilovegohyang.go.kr/upload/editor/20261230/fe5e7d13-1ea5-4106-b7ec-dadcb83c98e80/editor.png",
+      "https://ilovegohyang.go.kr/upload/featured/6408/202612301127220280.png"
+    ]
+  },
+  "6415": {
+    "id": "6415",
+    "name": "춘천에 기부하면 답례품으로 설향딸기, 닭갈비, 감자빵을 받을 수 있다니!!",
+    "host": "강원특별자치도 춘천시 기획예산과",
+    "start": "20261231",
+    "end": "20270103",
+    "hash": "2d11af58eee91632",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "review",
+    "reason": "image_only",
+    "locgov": "51110",
+    "region": "강원특별자치도 춘천시",
+    "posters": [
+      "https://ilovegohyang.go.kr/upload/featured/6415/202612310946000105.png"
+    ]
+  },
+  "6399": {
+    "id": "6399",
+    "name": "2027년 신년맞이 이벤트 26년 12월 28일부터 해남에 기부하고 福 받아가양이벤트",
+    "host": "해남군청 총무과",
+    "start": "20261228",
+    "end": "20270128",
+    "hash": "e8915615586aea81",
+    "quota": null,
+    "flags": [],
+    "note": "포스터: 해남미소 꾸러미 30명 추첨, 네이버페이 없음",
+    "category": "other",
+    "reason": "reviewed"
+  },
+  "6418": {
+    "id": "6418",
+    "name": "[전북도청] 특정기부 「가정위탁 아동용품 구입비 지원」, 「내 고향 서가 채우기」에 많은 관심 부탁드립니다.",
+    "host": "★전북특별자치도 - 도청😍🍀",
+    "start": "20261231",
+    "end": "20270108",
+    "hash": "cce910ad8a38a5d8",
+    "quota": null,
+    "flags": [
+      "지정(특정)사업 기부"
+    ],
+    "note": "",
+    "category": "none",
+    "reason": ""
+  },
+  "6419": {
+    "id": "6419",
+    "name": "[전남광주 서구] 새해복많이받으세요! 네이버페이 1만원 전체 증정!!!",
+    "host": "전남광주통합특별시 서구",
+    "start": "20270101",
+    "end": "20270131",
+    "hash": "07b205a6f995ec58",
+    "quota": null,
+    "flags": [],
+    "note": "",
+    "category": "other_amount",
+    "reason": ""
+  }
+}
